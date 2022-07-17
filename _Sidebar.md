@@ -17,3 +17,11 @@
   <li>Coommit Convention</li>
   <li>Coding Convention</li>
  </ul>   
+<h2>📄회의록</h2>
+<details>
+<summary>📅7월</summary
+ <ul>
+  <li>7월 14일</li>
+ </ul>
+</details> 
+ 
