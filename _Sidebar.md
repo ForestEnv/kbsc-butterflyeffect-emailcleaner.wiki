@@ -1,8 +1,9 @@
-<h1><a href-"https://github.com/ForestEnv/ButterflyEffect_emailCleaner/wiki">🏠Home</a></h1>
+<h1><a href="https://github.com/ForestEnv/ButterflyEffect_emailCleaner/wiki">🏠Home</a></h1>
+<h2><a href="https://github.com/orgs/ForestEnv/projects/5">🕙Timeline</h2>  
 <h2>📃기획서</h2>
  <ul>
    <li>제품 기획안</li>
-   <li>Backlog</li>
+   <a href="https://github.com/orgs/ForestEnv/projects/3"><li>Backlog</li></a>
    <li>사용자 여정 지도</li>
    <li>플로우차트</li>
    <li>정보 구조도</li>
