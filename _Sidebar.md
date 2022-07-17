@@ -1,0 +1,11 @@
+<h1><a href-"https://github.com/ForestEnv/ButterflyEffect_emailCleaner/wiki">🏠Home</a></h1>
+<h1>👉기획서</h1>
+ <ul>
+   <li>제품 기획안</li>
+   <li>Backlog</li>
+   <li>사용자 여정 지도</li>
+   <li>플로우차트</li>
+   <li>정보 구조도</li>
+   <li>시스템 아키텍처</li>
+   <li>API 설계</li>
+ 
