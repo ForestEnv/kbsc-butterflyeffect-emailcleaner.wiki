@@ -1,5 +1,5 @@
 <h1><a href-"https://github.com/ForestEnv/ButterflyEffect_emailCleaner/wiki">🏠Home</a></h1>
-<h1>👉기획서</h1>
+<h1>📃기획서</h1>
  <ul>
    <li>제품 기획안</li>
    <li>Backlog</li>
@@ -8,4 +8,11 @@
    <li>정보 구조도</li>
    <li>시스템 아키텍처</li>
    <li>API 설계</li>
- 
+ </ul>
+<h1>⛔Ground Rule
+ <ul>
+  <li>Team Rule</li>
+  <li>Github Rule</li>
+  <li>Coommit Convention</li>
+  <li>Coding Convention</li>
+ </ul>   
