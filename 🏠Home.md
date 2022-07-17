@@ -1,4 +1,3 @@
-# 🏠Home
 ## 🌲✋ Welcome ForestEnv ✋🌲 
 > 우리들의 작은 씨앗이 숲을 이룰 때까지...
 
