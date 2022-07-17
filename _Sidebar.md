@@ -19,7 +19,7 @@
  </ul>   
 <h2>📄회의록</h2>
 <details>
-<summary>📅7월</summary>
+<summary><h3>📅7월</h3></summary>
  <ul>
   <li>7월 14일 회의록</li>
  </ul>
