@@ -22,6 +22,7 @@
 <summary><h3>📅7월</h3></summary>
  <ul>
   <li><a href="https://github.com/ForestEnv/ButterflyEffect_emailCleaner/wiki/7%EC%9B%94-14%EC%9D%BC-%ED%9A%8C%EC%9D%98%EB%A1%9D">7월 14일 회의록</a></li>
+  <li><a href="https://github.com/ForestEnv/ButterflyEffect_emailCleaner/wiki/7%EC%9B%94-18%EC%9D%BC-%ED%9A%8C%EC%9D%98%EB%A1%9D">7월 18일 회의록</a></li>
  </ul>
 </details> 
  
