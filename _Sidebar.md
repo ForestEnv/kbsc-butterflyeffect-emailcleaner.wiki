@@ -12,7 +12,7 @@
  </ul>
 <h2>⛔Ground Rule</h2>
  <ul>
-  <li>Team Rule</li>
+  <li><a href="https://github.com/ForestEnv/ButterflyEffect_emailCleaner/wiki/Team-Rule">Team Rule</a></li>
   <li>Github Rule</li>
   <li>Coommit Convention</li>
   <li>Coding Convention</li>
