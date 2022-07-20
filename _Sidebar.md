@@ -2,7 +2,7 @@
 <h2><a href="https://github.com/orgs/ForestEnv/projects/5">🕙Timeline</h2>  
 <h2>📃기획서</h2>
  <ul>
-   <li>제품 기획안</li>
+   <li><a href="https://github.com/ForestEnv/ButterflyEffect_emailCleaner/wiki/%EC%A0%9C%ED%92%88-%EA%B8%B0%ED%9A%8D%EC%95%88">제품 기획안</a></li>
    <li><a href="https://github.com/orgs/ForestEnv/projects/3">Backlog</a></li>
    <li>사용자 여정 지도</li>
    <li>플로우차트</li>
