@@ -54,9 +54,14 @@
    </div>
    </details>
 <h2>📄데일리 스크럼</h2>
- <ul>
-   <li><a href="https://github.com/ForestEnv/ButterflyEffect_emailCleaner/wiki/Daily-Week-2">Week 2</a></li>
- </ul>
+<details>
+   <summary>Week 3</summary>
+   <div markdown="1">
+     <ul>
+       <li><a href="https://github.com/ForestEnv/ButterflyEffect_emailCleaner/wiki/Daily-Week3-day1">day1</a></li>
+     </ul>
+   </div>
+   </details>
 <h2>📄회고록</h2> 
  <ul>
    <li><a href="https://github.com/ForestEnv/ButterflyEffect_emailCleaner/wiki/Weekly-Week-1">Week 1 주간 회고</a></li>
