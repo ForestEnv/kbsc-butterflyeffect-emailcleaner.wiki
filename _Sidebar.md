@@ -18,6 +18,18 @@
   <li>Coding Convention</li>
  </ul>   
 <h2>📄회의록</h2>
+ <ul>
+   <li><a href="https://github.com/ForestEnv/ButterflyEffect_emailCleaner/wiki/Meeting-Week-1">Week 1</a></li>
+   <li><a href="https://github.com/ForestEnv/ButterflyEffect_emailCleaner/wiki/Meeting-Week-2">Week 2</a></li>
+ </ul>
+<h2>📄데일리 스크럼</h2>
+ <ul>
+   <li><a href="https://github.com/ForestEnv/ButterflyEffect_emailCleaner/wiki/Daily-Week-2">Week 2</a></li>
+ </ul>
+<h2>📄회고록</h2> 
+ <ul>
+   <li><a href="https://github.com/ForestEnv/ButterflyEffect_emailCleaner/wiki/Weekly-Week-1">Week 1 주간 회고</a></li>
+ </ul>
 <details>
 <summary><h3>📅7월</h3></summary>
  <ul>
