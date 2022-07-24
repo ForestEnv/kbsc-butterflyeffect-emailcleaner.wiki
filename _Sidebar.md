@@ -18,7 +18,7 @@
   <li>Coding Convention</li>
  </ul>   
 <h2>📄회의록</h2>
- <ul>
+ 
    <details>
    <summary>Week 1</summary>
    <div markdown="1">
@@ -53,7 +53,6 @@
      </ul>
    </div>
    </details>
- </ul>
 <h2>📄데일리 스크럼</h2>
  <ul>
    <li><a href="https://github.com/ForestEnv/ButterflyEffect_emailCleaner/wiki/Daily-Week-2">Week 2</a></li>
