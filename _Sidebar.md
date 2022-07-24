@@ -19,8 +19,40 @@
  </ul>   
 <h2>📄회의록</h2>
  <ul>
-   <li><a href="https://github.com/ForestEnv/ButterflyEffect_emailCleaner/wiki/Meeting-Week-1">Week 1</a></li>
-   <li><a href="https://github.com/ForestEnv/ButterflyEffect_emailCleaner/wiki/Meeting-Week-2">Week 2</a></li>
+   <details>
+   <summary>Week 1</summary>
+   <div markdown="1">
+     <ul>
+       <li><a href="https://github.com/ForestEnv/ButterflyEffect_emailCleaner/wiki/Meeting-718">7/18(월) 회의록 
+          </a></li>
+       <li><a href="https://github.com/ForestEnv/ButterflyEffect_emailCleaner/wiki/Meeting-719">7/19(화) 회의록 
+          </a></li>
+       <li><a href="https://github.com/ForestEnv/ButterflyEffect_emailCleaner/wiki/Meeting-720">7/20(수) 회의록 
+          </a></li>
+       <li><a href="https://github.com/ForestEnv/ButterflyEffect_emailCleaner/wiki/Meeting-721">7/21(목) 회의록 
+          </a></li>
+       <li><a href="https://github.com/ForestEnv/ButterflyEffect_emailCleaner/wiki/Meeting-722">7/22(금) 회의록 
+          </a></li>
+     </ul>
+   </div>
+   </details>
+   <details>
+   <summary>Week 2</summary>
+   <div markdown="1">
+     <ul>
+       <li><a href="https://github.com/ForestEnv/ButterflyEffect_emailCleaner/wiki/Meeting-725">7/25(월) 회의록 
+          </a></li>
+       <li><a href="https://github.com/ForestEnv/ButterflyEffect_emailCleaner/wiki/Meeting-726">7/26(화) 회의록 
+          </a></li>
+       <li><a href="https://github.com/ForestEnv/ButterflyEffect_emailCleaner/wiki/Meeting-727">7/27(수) 회의록 
+          </a></li>
+       <li><a href="https://github.com/ForestEnv/ButterflyEffect_emailCleaner/wiki/Meeting-728">7/28(목) 회의록 
+          </a></li>
+       <li><a href="https://github.com/ForestEnv/ButterflyEffect_emailCleaner/wiki/Meeting-729">7/29(금) 회의록 
+          </a></li>
+     </ul>
+   </div>
+   </details>
  </ul>
 <h2>📄데일리 스크럼</h2>
  <ul>
