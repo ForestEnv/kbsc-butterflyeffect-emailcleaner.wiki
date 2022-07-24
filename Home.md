@@ -20,9 +20,9 @@
 |---:|---:|---:|---:|---:|---:|---:|
 | | | | | |7/1|7/2|
 |7/3|7/4|7/5|7/6|7/7|7/8|7/9|
-|7/10|7/11|7/12|7/13|[7/14](https://github.com/ForestEnv/ButterflyEffect_emailCleaner/wiki/7%EC%9B%94-14%EC%9D%BC-%ED%9A%8C%EC%9D%98%EB%A1%9D)|7/15|7/16|
-|7/17|[7/18](https://github.com/ForestEnv/ButterflyEffect_emailCleaner/wiki/7%EC%9B%94-18%EC%9D%BC-%ED%9A%8C%EC%9D%98%EB%A1%9D)|[7/19](https://github.com/ForestEnv/ButterflyEffect_emailCleaner/wiki/7%EC%9B%94-19%EC%9D%BC-%ED%9A%8C%EC%9D%98%EB%A1%9D)|7/20|7/21|7/21|7/23|
-|7/24|7/25|7/26|7/27|7/28|7/29|7/30|
+|7/10|7/11|7/12|7/13|[7/14](https://github.com/ForestEnv/ButterflyEffect_emailCleaner/wiki/Meeting-0714)|7/15|7/16|
+|7/17|[7/18](https://github.com/ForestEnv/ButterflyEffect_emailCleaner/wiki/Meeting-0718)|[7/19](https://github.com/ForestEnv/ButterflyEffect_emailCleaner/wiki/Meeting-0719)|[7/20](https://github.com/ForestEnv/ButterflyEffect_emailCleaner/wiki/Meeting-0720)|[7/21](https://github.com/ForestEnv/ButterflyEffect_emailCleaner/wiki/Meeting-0721)|[7/22](https://github.com/ForestEnv/ButterflyEffect_emailCleaner/wiki/Meeting-0722)|7/23|
+|7/24|[7/25](https://github.com/ForestEnv/ButterflyEffect_emailCleaner/wiki/Meeting-0725)|7/26|7/27|7/28|7/29|7/30|
 |7/31|||||||
 </p>
 </details>
