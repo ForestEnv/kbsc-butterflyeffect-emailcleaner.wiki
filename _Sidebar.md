@@ -1,6 +1,6 @@
 <h2><a href="https://github.com/ForestEnv/ButterflyEffect_emailCleaner/wiki">🏠Home</a></h2>
 <h2><a href="https://github.com/orgs/ForestEnv/projects/5">🕙Timeline</h2>  
-<h2>📃제품 기획</h2>
+<h2>📃제품 설계</h2>
  <ul>
    <li><a href="https://github.com/ForestEnv/ButterflyEffect_emailCleaner/wiki/%EC%A0%9C%ED%92%88-%EA%B8%B0%ED%9A%8D%EC%95%88">기획안</a></li>
    <li><a href="https://github.com/ForestEnv/ButterflyEffect_emailCleaner/wiki/Feature List"> Feature List </a></li>
