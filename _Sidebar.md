@@ -5,9 +5,6 @@
    <li><a href="https://github.com/ForestEnv/ButterflyEffect_emailCleaner/wiki/%EC%A0%9C%ED%92%88-%EA%B8%B0%ED%9A%8D%EC%95%88">기획안</a></li>
    <li><a href="https://github.com/ForestEnv/ButterflyEffect_emailCleaner/wiki/Feature List"> Feature List </a></li>
    <li><a href="https://github.com/orgs/ForestEnv/projects/3">Backlog</a></li>
-   <li>플로우차트</li>
-   <li>정보 구조도</li>
-   <li>시스템 아키텍처</li>
    <li>API 문서</li>
  </ul>
 <h2>⛔Ground Rule</h2>
