@@ -11,7 +11,7 @@
  <ul>
   <li><a href="https://github.com/ForestEnv/ButterflyEffect_emailCleaner/wiki/Team-Rule">Team Rule</a></li>
   <li>Github Rule</li>
-  <li>Coommit Convention</li>
+  <li>Commit Convention</li>
   <li>Coding Convention</li>
  </ul>   
 <h2>📄회의록</h2>
