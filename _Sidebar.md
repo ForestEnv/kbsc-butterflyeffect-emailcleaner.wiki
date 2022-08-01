@@ -10,7 +10,7 @@
 <h2>⛔Ground Rule</h2>
  <ul>
   <li><a href="https://github.com/ForestEnv/ButterflyEffect_emailCleaner/wiki/Team-Rule">Team Rule</a></li>
-  <li>Github Rule</li>
+  <li><a href="https://github.com/ForestEnv/kbsc-butterflyeffect-emailcleaner/wiki/Github-Rule">Github Rule</a></li>
   <li>Commit Convention</li>
   <li>Coding Convention</li>
  </ul>   
