@@ -33,7 +33,7 @@
 |Sun|Mon|Tue|Wen|Thu|Fri|Sat|
 |---:|---:|---:|---:|---:|---:|---:|
 | |[8/1](https://github.com/ForestEnv/kbsc-butterflyeffect-emailcleaner/wiki/Daily-Week3-day1)|[8/2](https://github.com/ForestEnv/kbsc-butterflyeffect-emailcleaner/wiki/Daily-Week3-day2)|[8/3](https://github.com/ForestEnv/kbsc-butterflyeffect-emailcleaner/wiki/Daily-Week3-day3)|[8/4](https://github.com/ForestEnv/kbsc-butterflyeffect-emailcleaner/wiki/Daily-Week3-day4)|[8/5](https://github.com/ForestEnv/kbsc-butterflyeffect-emailcleaner/wiki/Daily-Week3-day5)|8/6|
-|8/7|[8/8](https://github.com/ForestEnv/kbsc-butterflyeffect-emailcleaner/wiki/Daily-Week4-day1)|[8/9](https://github.com/ForestEnv/kbsc-butterflyeffect-emailcleaner/wiki/Daily-Week4-day2)|[8/10](https://github.com/ForestEnv/kbsc-butterflyeffect-emailcleaner/wiki/0810-meeting)|[8/11](https://github.com/ForestEnv/kbsc-butterflyeffect-emailcleaner/wiki/0811-meeting)|8/12|8/13|
+|8/7|[8/8](https://github.com/ForestEnv/kbsc-butterflyeffect-emailcleaner/wiki/Daily-Week4-day1)|[8/9](https://github.com/ForestEnv/kbsc-butterflyeffect-emailcleaner/wiki/Daily-Week4-day2)|[8/10](https://github.com/ForestEnv/kbsc-butterflyeffect-emailcleaner/wiki/0810-meeting)|[8/11](https://github.com/ForestEnv/kbsc-butterflyeffect-emailcleaner/wiki/0811-meeting)|[8/12](https://github.com/ForestEnv/kbsc-butterflyeffect-emailcleaner/wiki/0812-meeting)|8/13|
 |8/14|8/15|8/16|8/17|8/18|8/19|8/20|
 |8/21|8/22|8/23|8/24|8/25|8/26|8/27|
 |8/28|8/29|8/30|8/31||||
