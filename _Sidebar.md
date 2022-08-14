@@ -65,6 +65,10 @@
        <li><a href="https://github.com/ForestEnv/ButterflyEffect_emailCleaner/wiki/Daily-Week3-day1">day1</a></li>
        <li><a href="https://github.com/ForestEnv/ButterflyEffect_emailCleaner/wiki/Daily-Week3-day2">day2</a></li>
        <li><a href="https://github.com/ForestEnv/ButterflyEffect_emailCleaner/wiki/Daily-Week3-day3">day3</a></li>
+       <li><a href="https://github.com/ForestEnv/ButterflyEffect_emailCleaner/wiki/Daily-Week3-day4">day4</a></li>
+       <li><a href="https://github.com/ForestEnv/ButterflyEffect_emailCleaner/wiki/Daily-Week3-day5">day5</a></li>
+       <li><a href="https://github.com/ForestEnv/ButterflyEffect_emailCleaner/wiki/Daily-Week4-day6">day6</a></li>
+       <li><a href="https://github.com/ForestEnv/ButterflyEffect_emailCleaner/wiki/Daily-Week4-day7">day7</a></li>
      </ul>
    </div>
    </details>
