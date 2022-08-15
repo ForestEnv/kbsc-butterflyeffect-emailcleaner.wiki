@@ -79,20 +79,12 @@
     </ul>
   </div>
 </details>
-<details>
-  <summary>Week 4</summary>
-  <div markdown="1">
-    <ul>
-       <li><a href="https://github.com/ForestEnv/ButterflyEffect_emailCleaner/wiki/Daily-Week4-day3">day3</a></li>
-    </ul>
-  </div>
-</details>
 <h2>📄Meeting</h2>
 <details>
    <summary>Week 4</summary>
    <div markdown="1">
      <ul>
-       <li><a href="https://github.com/ForestEnv/ButterflyEffect_emailCleaner/wiki/Daily-Week4-day3">day3</a></li>
+       <li><a href="https://github.com/ForestEnv/ButterflyEffect_emailCleaner/wiki/0801 meeting">day3</a></li>
      </ul>
    </div>
 </details>
