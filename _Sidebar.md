@@ -84,7 +84,9 @@
    <summary>Week 4</summary>
    <div markdown="1">
      <ul>
-       <li><a href="https://github.com/ForestEnv/ButterflyEffect_emailCleaner/wiki/0801 meeting">day3</a></li>
+       <li><a href="https://github.com/ForestEnv/ButterflyEffect_emailCleaner/wiki/0810 meeting">day3</a></li>
+       <li><a href="https://github.com/ForestEnv/ButterflyEffect_emailCleaner/wiki/0811 meeting">day4</a></li>
+       <li><a href="https://github.com/ForestEnv/ButterflyEffect_emailCleaner/wiki/0812 meeting">day5</a></li>
      </ul>
    </div>
 </details>
